@@ -1,0 +1,15 @@
+{
+  "topic": "CVE-2024-6385 (OpenSSH) \u2013 Critical remote code execution vulnerability affecting millions of Linux servers worldwide",
+  "post_text": "Millions of Linux servers running older OpenSSH versions are vulnerable to unauthenticated remote code execution right now.\n\nCVE-2024-6385 was disclosed last week with a CVSS score of 9.8. The vulnerability allows attackers to execute arbitrary code on affected systems without credentials \u2014 just network access.\n\nWhat happened:\nAn integer overflow in OpenSSH's packet handling logic can be triggered during the authentication phase. Attackers who craft malicious packets can achieve RCE on unpatched versions prior to OpenSSH 9.8p1.\n\nWhy it matters:\nOpenSSH is the de facto remote access standard on Linux infrastructure. Every unpatched server in production is a direct entry point for lateral movement, data exfiltration, and persistent access.\n\nWhat defenders need to do now:\n\u2192 Audit all Linux systems in your environment and identify OpenSSH versions. Prioritize servers facing the internet.\n\u2192 Patch to OpenSSH 9.8p1 or later immediately. If immediate patching isn't possible, implement network-level IP whitelisting on SSH ports.\n\u2192 Monitor logs for suspicious connection attempts to SSH ports \u2014 look for repeated authentication failures and unusual packet sizes.\n\nI'm tracking this closely in real-time threat analysis. The exploit proof-of-concept is already in circulation, and we'll likely see widespread scanning activity within days.\n\nHow many production Linux servers in your organization are you confident are on OpenSSH 9.8p1 or later?\n\nI'm actively searching for SOC Analyst, VA/PT, and Penetration Tester roles (remote, full-time). With a year of hands-on internship experience and Security+ certification obtained August 2026, I'm focused on threat detection and vulnerability assessment work. Open to referrals and connections \u2014 if you know of relevant opportunities or want to collaborate on threat intelligence, let's connect.",
+  "hashtags": [
+    "#CyberSecurity",
+    "#CVE2024",
+    "#OpenSSH",
+    "#ThreatsOfTheWeek",
+    "#SOCAnalyst",
+    "#OpenToWork",
+    "#CyberSecurityJobs"
+  ],
+  "post_type": "threat_of_week",
+  "date": "2026-11-23"
+}
