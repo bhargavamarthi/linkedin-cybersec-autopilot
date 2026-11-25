@@ -1,0 +1,14 @@
+{
+  "topic": "Why Zero Trust isn't just a buzzword \u2014 it's a response to a fundamental shift in how breaches happen",
+  "post_text": "Microsoft's breach in 2023 that exposed internal source code didn't start with a stolen admin password. It started with a compromised legacy non-federated account that the company *assumed* was low-risk \u2014 and that assumption cost them millions and months of investigation.\n\nThat's Zero Trust in reverse.\n\nZero Trust doesn't mean \"trust no one.\" It means: stop assuming. Every access request \u2014 whether from inside your network or outside, whether from a \"trusted\" device or a new one \u2014 gets verified as if it's untrusted. No free passes. No legacy exceptions.\n\nHere's why it matters:\n\n\u2192 Perimeter-based security (the old model) assumes that if you're inside the network, you're safe. The Microsoft breach proved that assumption kills you.\n\n\u2192 Zero Trust flips it: verify identity, verify device health, verify context \u2014 *every time* \u2014 before granting access. No shortcuts.\n\n\u2192 The real win isn't perfect security; it's stopping lateral movement. If an attacker gets one credential or one compromised device, they don't automatically get the keys to the kingdom.\n\n\u2192 It's expensive to implement, which is why it's still mostly aspirational in mid-market environments. But breaches are more expensive.\n\nThe tools exist: MFA, device compliance checks, microsegmentation, privileged access management. The friction is real. But the alternative \u2014 trusting your network perimeter \u2014 has a 20-year track record of failure.\n\nIf your organization still operates on \"once you're on the network, you're in,\" what's your actual plan for when that assumption breaks? (And it will.)\n\nI'm actively job-searching for SOC Analyst, VA/PT Analyst, or Penetration Tester roles \u2014 remote. If you've seen Zero Trust deployed well (or survived the messy rollout), I'd value the connection and any leads in your network.",
+  "hashtags": [
+    "#CyberSecurity",
+    "#ZeroTrust",
+    "#InfoSec",
+    "#AccessControl",
+    "#OpenToWork",
+    "#CyberSecurityJobs"
+  ],
+  "post_type": "concept_explainer",
+  "date": "2026-11-25"
+}
