@@ -1,0 +1,14 @@
+{
+  "topic": "Why MITRE ATT&CK is not just a taxonomy \u2014 it's your adversary's playbook",
+  "post_text": "Most security teams treat MITRE ATT&CK like a filing cabinet. They don't. It's a adversary decision tree.\n\nWhen Hafnium exploited Exchange Server in March 2021 (CVE-2021-26855, 26858, 26857, 27065), they didn't pick random exploits. Each step \u2014 initial access via web shell, credential dumping, lateral movement \u2014 mapped directly to ATT&CK techniques. Defenders who understood the framework didn't chase alerts randomly. They asked: \"What's the next logical step in this attack chain?\"\n\nHere's what shifts when you think of ATT&CK as adversary logic, not just labels:\n\n\u2192 Techniques cluster into tactics in sequence. An attacker who gains initial access via phishing (Technique: Spearphishing Link) almost always moves to Discovery (Technique: Account Discovery) before Lateral Movement. That's the rhythm.\n\n\u2192 You can map your existing detections to techniques, then identify the gaps. If you're only catching Discovery, you're missing the entry and exit.\n\n\u2192 Threat intelligence becomes predictive. When you see a technique in the wild, you don't just log it \u2014 you harden against the 3-5 techniques that typically follow it.\n\n\u2192 Red teams and blue teams finally speak the same language. No more \"we found a vulnerability\" vs \"that's not critical.\" It's \"that enables Lateral Movement, which is in the adversary's known playbook.\"\n\nThe Hafnium chain is textbook ATT&CK reasoning: Initial Access (web shell) \u2192 Persistence (additional web shells) \u2192 Discovery (mailbox search) \u2192 Collection (email exfiltration) \u2192 Exfiltration. Defenders who saw the Exchange CVE and immediately assumed Lateral Movement next would have missed the real pattern.\n\nIf you're running a SOC or building detections, what's one technique in the MITRE ATT&CK matrix where you have zero visibility right now?\n\nI'm actively searching for SOC Analyst and Vulnerability Assessment roles (remote). I've spent the last year working through cybersecurity fundamentals in an internship and recently obtained my Security+ certification. If you've got a lead or just want to swap ATT&CK frameworks and detection gaps, let's connect.",
+  "hashtags": [
+    "#CyberSecurity",
+    "#MITREATCK",
+    "#ThreatDetection",
+    "#SOCAnalyst",
+    "#OpenToWork",
+    "#CyberSecurityJobs"
+  ],
+  "post_type": "concept_explainer",
+  "date": "2026-12-03"
+}
