@@ -1,0 +1,15 @@
+{
+  "topic": "MITRE ATT&CK: Why it matters and what it actually does",
+  "post_text": "MITRE ATT&CK isn't a tool. It's a shared language for how adversaries actually operate\u2014and most teams still treat it like optional reading.\n\nWhen investigators analyzed the 2020 SolarWinds supply-chain attack, they mapped each step to ATT&CK tactics and techniques. That wasn't academic exercise\u2014it let defenders worldwide instantly understand what happened, what to look for, and what to hunt for next.\n\nHere's what MITRE ATT&CK really does:\n\n\u2192 Maps real adversary behavior to named techniques (e.g., \"Lateral Movement via Pass-the-Hash\" = T1550.002)\n\u2192 Gives your SOC a shared vocabulary\u2014so \"they moved laterally\" becomes \"T1550.002 and here's why it matters\"\n\u2192 Lets you build detections against known TTPs instead of guessing what to monitor\n\u2192 Ties threat intel directly to defensive actions\n\nI see teams drowning in alerts without asking: \"Which MITRE technique does this represent?\" That question changes everything. Suddenly your detection becomes deliberate, your response becomes fast, and your threat hunting has direction.\n\nThe framework isn't perfect\u2014it evolves, sometimes slowly\u2014but it's the closest thing we have to a universal map of adversary playbooks.\n\nWhen you're building a detection rule or hunting for compromise, are you mapping it to ATT&CK first, or building blind?\n\nI'm actively searching for SOC Analyst and VA/PT roles (remote), bringing 1 year of hands-on internship experience and CompTIA Security+ (Aug 2026). If you're hiring or know someone who is, I'd value the connection.",
+  "hashtags": [
+    "#MitreAttack",
+    "#ThreatHunting",
+    "#SOCAnalytics",
+    "#CyberSecurityCareers",
+    "#OpenToWork",
+    "#SOCAnalyst",
+    "#InfoSecCommunity"
+  ],
+  "post_type": "concept_explainer",
+  "date": "2026-12-09"
+}
