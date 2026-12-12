@@ -1,0 +1,15 @@
+{
+  "topic": "Why MITRE ATT&CK is not just a taxonomy \u2014 it's a threat language that changes how you detect and hunt",
+  "post_text": "Most security teams treat MITRE ATT&CK like a filing cabinet: open it when you need to label something, then close it. That's the misunderstanding costing you visibility.\n\nATT&CK is a *behavioral framework* \u2014 a shared language for how adversaries actually move through your environment, step by step. When you map incidents to it, you stop thinking about tools and start thinking like the attacker.\n\nTake the 2020 SolarWinds supply-chain compromise (CVE-2020-14687). The initial infection was a backdoor in an update. But the *real* threat materialized in post-compromise behavior: credential dumping, lateral movement, persistence across multiple systems.\n\nIf you only monitored \"file execution,\" you'd miss the attack. But if you mapped the kill chain to MITRE ATT&CK tactics \u2014 Credential Access, Lateral Movement, Persistence \u2014 you can build detections for *each step*, not just the entry point.\n\nHere's what shifts when you embrace it:\n\n\u2192 Detection becomes threat-agnostic: You're not hunting \"SolarWinds attacks\" \u2014 you're hunting the *behaviors* that every serious adversary uses.\n\n\u2192 Threat hunting gets a blueprint: You know which sub-techniques to prioritize based on your environment and risk.\n\n\u2192 Cross-team language improves: When your SOC, red team, and threat intel speak ATT&CK, context stops getting lost in translation.\n\n\u2192 Your security investment scales: One detection rule mapped to ATT&CK covers multiple campaigns.\n\nThe vendors won't tell you this \u2014 they want you buying new tools. But the teams catching intrusions early know: *understanding the behavior beats having the most expensive stack.*\n\nIf you're building detections for your environment today, are you mapping them to specific ATT&CK techniques, or are you still writing rules around tools and file hashes?\n\nI'm actively searching for SOC Analyst and Penetration Testing roles (remote, full-time) where I can apply behavioral-driven threat intelligence and detection engineering. I bring 1 year of hands-on remote internship experience and Security+ (August 2026). If your team is investing in MITRE ATT&CK-driven processes or threat hunting, I'd value connecting with you.",
+  "hashtags": [
+    "#CyberSecurity",
+    "#MitreATTACK",
+    "#ThreatHunting",
+    "#DetectionEngineering",
+    "#SOCAnalyst",
+    "#OpenToWork",
+    "#PenetrationTesting"
+  ],
+  "post_type": "concept_explainer",
+  "date": "2026-12-12"
+}
