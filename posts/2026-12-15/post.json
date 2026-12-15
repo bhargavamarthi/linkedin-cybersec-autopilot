@@ -1,0 +1,14 @@
+{
+  "topic": "MITRE ATT&CK: Why it's not just a reference database",
+  "post_text": "MITRE ATT&CK is widely treated as a lookup table. It's actually a tactical translation layer between threat behavior and your defense strategy.\n\nHere's why that matters: When the SolarWinds supply-chain attack (CVE-2020-14882) unfolded in December 2020, defenders didn't just see \"malware infected a build server.\" Organizations using ATT&CK could map the adversary's behavior to specific techniques \u2014 Initial Access (T1195: Supply Chain Compromise), Persistence (T1547: Boot or Logon Autostart Execution), Defense Evasion (T1027: Obfuscated Files or Information) \u2014 and immediately ask: \"Which of our controls actually address this chain?\"\n\nWithout that framework, the response is reactive guesswork. With it, the response is systematic.\n\n\u2192 ATT&CK forces you to think in techniques, not just \"bad things.\" That shifts your mindset from catching signatures to anticipating behaviors.\n\n\u2192 It's the bridge between threat intelligence (\"Fancy Bear used X\") and defensive architecture (\"We need to detect X, here's where it breaks our assumptions\").\n\n\u2192 It's not about memorizing the matrix. It's about using it to audit gaps in your visibility and control stack.\n\nI see teams skip this because the matrix looks overwhelming. But organizations that actually embed ATT&ACK into threat modeling, detection engineering, and incident response close attack chains faster.\n\nWhen you see a detected technique in your SIEM or EDR, can you immediately name 2-3 downstream techniques the adversary *might* use next \u2014 and whether you have controls for them?\n\nI'm actively searching for SOC Analyst, VA/PT Analyst, or Penetration Tester roles (remote, full-time). I'm building detection and threat analysis skills through hands-on work, and I'm keen to work with teams that think operationally about frameworks like ATT&CK. Open to connecting and referrals.",
+  "hashtags": [
+    "#MitreAttack",
+    "#ThreatIntelligence",
+    "#CyberSecurityDefense",
+    "#SOCAnalyst",
+    "#OpenToWork",
+    "#CyberSecurityJobs"
+  ],
+  "post_type": "concept_explainer",
+  "date": "2026-12-15"
+}
