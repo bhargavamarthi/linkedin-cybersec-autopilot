@@ -1,0 +1,14 @@
+{
+  "topic": "Why MITRE ATT&CK is not just a framework\u2014it's a shared language for detecting adversary behavior",
+  "post_text": "Most security teams talk about 'lateral movement' or 'data exfiltration,' but they're using different mental models. MITRE ATT&CK fixes that\u2014and the 2024 MOVEit Transfer breach proves why it matters.\n\nMOVEit (CVE-2024-5806) was exploited by Cl0p ransomware gang to steal data from hundreds of organizations. The attack chain was:\n\u2192 Initial Access (T1190: Exploit Public-Facing Application)\n\u2192 Persistence (T1547: Boot or Logon Autostart Execution)\n\u2192 Privilege Escalation (T1134: Access Token Manipulation)\n\u2192 Lateral Movement (T1570: Lateral Tool Transfer)\n\u2192 Exfiltration (T1020: Automated Exfiltration)\n\nHere's why this matters: If your SOC uses generic detection rules (\"suspicious file transfer\"), you'll miss variants. But if you map detections to ATT&CK tactics and techniques, you create a *reusable framework*. When a new MOVEit variant surfaces, you don't rewrite detections\u2014you pivot your existing T1570 logic to the new executable.\n\nATT&CK is not just red team reference material. It's:\n\u2192 A standardized taxonomy for threat reporting\n\u2192 A foundation for behavior-based detection (EDR, SIEM)\n\u2192 A bridge between penetration tests and defensive posture\n\u2192 A way to measure coverage gaps in your environment\n\nI apply this in threat analysis: instead of saying \"attackers exfiltrated data,\" I ask *which* technique (T1041 Exfiltration Over C2, T1537 Transfer Data to Cloud Account, etc.). That precision changes how you detect and hunt.\n\nAre you mapping your detection rules to ATT&CK techniques, or are you still chasing individual malware families?\n\nI'm actively looking for SOC Analyst and Penetration Testing roles (remote). If you're building a detection pipeline grounded in ATT&CK, or know of a team doing real threat-driven work, let's connect.",
+  "hashtags": [
+    "#MitreAttack",
+    "#ThreatHunting",
+    "#SOCAnalyst",
+    "#Cybersecurity",
+    "#OpenToWork",
+    "#PenetrationTesting"
+  ],
+  "post_type": "concept_explainer",
+  "date": "2026-12-16"
+}
