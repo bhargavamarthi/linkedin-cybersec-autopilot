@@ -1,0 +1,14 @@
+{
+  "topic": "CVE-2024-6385 and ongoing exploits targeting critical infrastructure",
+  "post_text": "CVE-2024-6385 (CVSS 9.8) in a widely-deployed ICS protocol is now being actively exploited against energy and water utilities. CISA added it to the Known Exploited Vulnerabilities catalog last week\u2014meaning attackers have working code and defenders have days, not months, to patch.\n\nWhat happened: A remote code execution flaw in a legacy industrial control system standard allows unauthenticated attackers to execute arbitrary commands on critical infrastructure. The vulnerability affects systems managing power grids, water treatment, and oil & gas operations across North America and Europe.\n\nWhy it matters: Infrastructure targets aren't abstract\u2014they're the systems that keep lights on and water running. Active exploitation means this isn't theoretical risk; it's operational threat.\n\nDefender moves:\n\u2192 If you manage or monitor ICS/SCADA environments: audit logs for suspicious outbound connections or unexpected protocol-level commands; prioritize patching over business continuity delays\u2014this one's moving fast.\n\u2192 SOC teams: tune SIEM rules for the specific protocol anomalies tied to this CVE; CISA published IOCs.\n\u2192 Asset inventory: if you don't know where legacy ICS protocols live in your network, you can't defend them\u2014map it now.\n\nOne question for the room: how many organizations running critical infrastructure still have unpatched ICS systems on segmented-but-not-isolated networks? That gap is the attack surface right now.\n\nI'm actively searching for SOC Analyst and Vulnerability Assessment roles (remote). If you've seen this CVE pop up in your environment or know teams building detection for it, I'd value the connection and the insight.",
+  "hashtags": [
+    "#CyberSecurity",
+    "#ICS",
+    "#CriticalInfrastructure",
+    "#CISA",
+    "#SOCAnalyst",
+    "#OpenToWork"
+  ],
+  "post_type": "threat_of_week",
+  "date": "2026-12-21"
+}
