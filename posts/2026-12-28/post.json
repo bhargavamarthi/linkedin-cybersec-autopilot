@@ -1,0 +1,14 @@
+{
+  "topic": "CVE-2024-50629 \u2014 Critical Windows SmartScreen Bypass Affecting Enterprise Endpoints",
+  "post_text": "Microsoft disclosed CVE-2024-50629 this week \u2014 a critical SmartScreen authentication bypass that affects Windows across enterprise environments. Attackers can forge reputation metadata to bypass reputation checks entirely, allowing malware to execute without warning.\n\nThis isn't theoretical. SmartScreen is the last line of defense for millions of users downloading files from the web. A bypass here means an attacker can deliver ransomware, spyware, or wiper malware directly to an unpatched endpoint and have it appear legitimate to Windows.\n\nWhat defenders need to do now:\n\u2192 Audit which systems still run outdated Windows versions without KB patches \u2014 SmartScreen relies on current threat intelligence feeds\n\u2192 Monitor for Office macro execution and suspicious .exe/.msi downloads in network logs \u2014 bypassed reputation checks will show normal-looking download chains\n\u2192 Enforce application whitelisting or code-signing policies on high-value endpoints to catch forged executables even if SmartScreen fails\n\nThe real risk isn't the CVE itself \u2014 it's the lag time. Patches exist, but adoption always lags. How many endpoints in your environment are still running unpatched Windows builds, and do you know which ones?\n\nI'm actively searching for SOC Analyst and Vulnerability Assessment roles where I can apply this kind of threat-hunting work. I bring 1 year of hands-on remote internship experience and Security+ certification. If you're hiring or know someone who is, I'd welcome the conversation.",
+  "hashtags": [
+    "#CyberSecurity",
+    "#CVE2024",
+    "#WindowsSecurity",
+    "#ThreatIntelligence",
+    "#SOCAnalyst",
+    "#OpenToWork"
+  ],
+  "post_type": "threat_of_week",
+  "date": "2026-12-28"
+}
