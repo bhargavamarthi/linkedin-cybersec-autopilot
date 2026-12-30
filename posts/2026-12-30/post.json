@@ -1,0 +1,14 @@
+{
+  "topic": "Zero Trust Architecture: Why 'Never Trust, Always Verify' Stops Breaches Like the 2013 Target Incident",
+  "post_text": "The 2013 Target breach exposed 40 million credit cards because attackers moved freely inside the network after stealing HVAC vendor credentials. Once in, they were trusted. That's the core failure Zero Trust solves.\n\nZero Trust doesn't mean paranoia\u2014it means verification at every step, regardless of location or prior trust.\n\nHere's how it differs from traditional perimeter security:\n\n\u2192 **Old model**: Harden the firewall, trust everything inside.\n\u2192 **Zero Trust model**: Verify identity and device health *before* each access request. No implicit trust from location.\n\nI think of it like airport security:\n- Perimeter approach: Check your ID once at the gate, roam the terminal freely.\n- Zero Trust approach: Check credentials and boarding pass before each door\u2014gate, restroom, restaurant, boarding ramp.\n\nIn the Target case, the HVAC contractor's credentials got them in\u2014but Zero Trust would have required continuous verification of *who* was using those credentials, *what device*, *from where*, and *what they were accessing*. The dwell time between breach and detection drops dramatically.\n\nKey components:\n\u2192 Microsegmentation: Divide the network so lateral movement is blocked.\n\u2192 Continuous authentication: Don't expire trust; verify on every transaction.\n\u2192 Least privilege: Every user, service, and device gets minimal permissions needed\u2014no more.\n\nThe challenge I see is implementation. It's not a tool you buy\u2014it's an architecture you build. Many teams misread \"never trust\" as \"encrypt everything and slow everything down.\" The real win is granular, enforced policy.\n\nIf you're deploying or evaluating Zero Trust, how are you planning to handle the verification overhead without killing user experience?\n\nI'm actively searching for SOC Analyst and Penetration Testing roles (remote, full-time). I've spent the past year in hands-on cybersecurity work through an internship and recently earned my CompTIA Security+. I'd welcome referrals or connection with teams building detection and response capabilities.",
+  "hashtags": [
+    "#ZeroTrust",
+    "#CyberSecurity",
+    "#SecurityArchitecture",
+    "#SOCAnalyst",
+    "#OpenToWork",
+    "#CyberSecurityJobs"
+  ],
+  "post_type": "concept_explainer",
+  "date": "2026-12-30"
+}
